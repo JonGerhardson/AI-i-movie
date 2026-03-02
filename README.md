@@ -1,4 +1,6 @@
-Work in progress...
+Work in progress... 
+
+For videos with people speaking, app expects [https://github.com/m-bain/whisperX](https://github.com/m-bain/whisperX) to be available on port 9000 to get timestamped transcript. 
 
 
 # Media Editing Agent
