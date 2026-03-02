@@ -1,3 +1,6 @@
+Work in progress...
+
+
 # Media Editing Agent
 
 An AI-powered media editing agent built on a dual-agent **Planner/Executor** architecture. The system orchestrates complex video projects, reasoning about narrative sequences conceptually before delegating mathematically verified edits to a rendering engine.
